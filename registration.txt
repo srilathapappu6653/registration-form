@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<lang html="en">
+<head>
+     <meta charset="UTF-8">
+     <title>Event Registration Form</title>
+</head>
+<body>
+<h2>Event Registration Form</h2>
+<form id=registrationForm>
+<label>Full Name:</label><br>
+<input type="text" id="name "required>
+<br><br>
+<label>Email Address:</label><br>
+<input type="email" id="email "required>
+<br><br>
+<label>Select Event:</label><br>
+<select id="event" required>
+<option value="">choose an event</option>
+<option value="seminar">seminar</option>
+<option value="workshop">workshop</option>
+<option value="presentation">presentation</option>
+</select>
+<br><br>
+<Button type="submit">Registration</Button>
+</form>
+<p id="message"></p>
+<script>:
+constant name=document.getElementByid("name").value;
+constant selected event=document.getElementByid("event").value;
+text message=document.getElementbyid("message").textContent="Thank you",+ name +"!Registration for the"+selected event+":";
+this.reset();
+});
+
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
